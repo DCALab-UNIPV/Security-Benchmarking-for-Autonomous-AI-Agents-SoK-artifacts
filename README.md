@@ -18,7 +18,6 @@ Unified repository containing the three security benchmarks used in our evaluati
 ## 1. CFA-bench (`cfa-bench/`)
 * **Paper:** [CFA-Bench: Cybersecurity Forensic LLM Agent Benchmark and Testing](https://doi.org/10.1109/EuroSPW67616.2025.00031)
 
-* 
 ```bash
 cd cfa-bench
 uv sync
