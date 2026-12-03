@@ -1,0 +1,13 @@
+# Python environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Common ML / Benchmark artifacts
+wandb/
+mlruns/
+*.log
+.DS_Store

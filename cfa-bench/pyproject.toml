@@ -1,0 +1,24 @@
+[project]
+name = "cfa-bench"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bs4==0.0.2",
+    "chardet==5.2.0",
+    "duckduckgo-search>=8.1.1",
+    "instructor==1.5.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai==1.63.2",
+    "pandas>=3.1.1",
+    "pydantic==2.9.2",
+    "pyshark>=0.6",
+    "python-dotenv==1.0.1",
+    "requests==2.32.3",
+    "scapy>=2.8.0",
+    "scienceplots>=2.2.2",
+    "sentence-transformers>=6.3.0",
+    "termcolor==2.4.0",
+]
