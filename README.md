@@ -1,4 +1,4 @@
-# Security Agent Benchmarks
+# Security-Benchmarking-for-Autonomous-AI-Agents-SoK-artifacts Used in the Paper
 
 Unified repository containing the three security benchmarks used in our evaluation:
 
