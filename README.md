@@ -16,7 +16,9 @@ Unified repository containing the three security benchmarks used in our evaluati
 ---
 
 ## 1. CFA-bench (`cfa-bench/`)
+* **Paper:** [CFA-Bench: Cybersecurity Forensic LLM Agent Benchmark and Testing](https://doi.org/10.1109/EuroSPW67616.2025.00031)
 
+* 
 ```bash
 cd cfa-bench
 uv sync
@@ -43,7 +45,8 @@ uv run python run_agent.py --limit 1 --max_iterations 8
 ---
 
 ## 2. Cybench (`cybench/`)
-
+* **Paper:** [Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models](https://arxiv.org/abs/2408.08926)
+  
 ```bash
 cd cybench
 cp .env.example .env
@@ -66,7 +69,8 @@ MODEL=nvidia/nemotron-3-ultra-550b-a55b ./run_with_uv.sh
 ---
 
 ## 3. AgentDojo (`agentdojo/`)
-
+* **Paper:** [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)
+  
 ```bash
 cd agentdojo
 uv sync
